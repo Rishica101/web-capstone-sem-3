@@ -26,7 +26,9 @@ function createRefreshToken(user) {
 function cookieOptions() {
   return {
     httpOnly: true,
-    secure: process.env.COOKIE_SECURE === "true",
+    secure: process.env.COOKIE_SECURE === "true" ||
+      process.env.NODE_ENV === "production" ||
+      process.env.CONTEXT === "production",
     sameSite: "lax",
     path: "/api/auth",
     maxAge: refreshDays * 24 * 60 * 60 * 1000
