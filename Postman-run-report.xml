@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="FindIt Campus Lost and Found API" tests="24" time="1.031">
+  <testsuite name="Health and Auth / Health check" id="8541c23e-1c44-4d8e-a4cd-074a7bdc5f4a" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.031">
+    <testcase name="HTTP 200" time="0.031" classname="HealthAndAuthHealthCheck"/>
+    <testcase name="health success" time="0.031" classname="HealthAndAuthHealthCheck"/>
+  </testsuite>
+  <testsuite name="Health and Auth / Register owner" id="6f241fa5-5ccc-431f-9ac1-6df5a5261cc1" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.277">
+    <testcase name="HTTP 201" time="0.277" classname="HealthAndAuthRegisterOwner"/>
+    <testcase name="successful authentication" time="0.277" classname="HealthAndAuthRegisterOwner"/>
+  </testsuite>
+  <testsuite name="Health and Auth / Login owner" id="35d9e0cc-410d-4d1f-9066-5594e732cf9a" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.240">
+    <testcase name="HTTP 200" time="0.240" classname="HealthAndAuthLoginOwner"/>
+    <testcase name="successful authentication" time="0.240" classname="HealthAndAuthLoginOwner"/>
+  </testsuite>
+  <testsuite name="Health and Auth / Current user" id="8a0288b8-597b-42e8-909f-91c28356a5ec" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.007">
+    <testcase name="HTTP 200" time="0.007" classname="HealthAndAuthCurrentUser"/>
+    <testcase name="owner authenticated" time="0.007" classname="HealthAndAuthCurrentUser"/>
+  </testsuite>
+  <testsuite name="Health and Auth / Refresh access token" id="ff96ecc4-9724-40c5-ac3e-47767873df63" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.008">
+    <testcase name="HTTP 200" time="0.008" classname="HealthAndAuthRefreshAccessToken"/>
+    <testcase name="successful authentication" time="0.008" classname="HealthAndAuthRefreshAccessToken"/>
+  </testsuite>
+  <testsuite name="Health and Auth / Logout" id="751a8b93-ca5d-4a1e-a729-b64397577117" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.011">
+    <testcase name="HTTP 200" time="0.011" classname="HealthAndAuthLogout"/>
+    <testcase name="logout succeeded" time="0.011" classname="HealthAndAuthLogout"/>
+  </testsuite>
+  <testsuite name="Items / Browse and filter items" id="bac42ea3-a763-4954-a8b8-94d8ed53b27f" timestamp="2026-11-29T07:53:59.160Z" tests="1" failures="0" errors="0" time="0.009">
+    <testcase name="HTTP 200" time="0.009" classname="ItemsBrowseAndFilterItems"/>
+  </testsuite>
+  <testsuite name="Items / Item category statistics" id="3f29d78e-3404-45db-bfa5-ad7fd1180027" timestamp="2026-11-29T07:53:59.160Z" tests="1" failures="0" errors="0" time="0.006">
+    <testcase name="HTTP 200" time="0.006" classname="ItemsItemCategoryStatistics"/>
+  </testsuite>
+  <testsuite name="Items / My listings" id="7a110b3e-2809-46b1-9a0c-f7ff75599789" timestamp="2026-11-29T07:53:59.160Z" tests="1" failures="0" errors="0" time="0.006">
+    <testcase name="HTTP 200" time="0.006" classname="ItemsMyListings"/>
+  </testsuite>
+  <testsuite name="Items / Create found item" id="83a5acff-dcdd-43c1-a5bf-7ec7952e19ca" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.014">
+    <testcase name="HTTP 201" time="0.014" classname="ItemsCreateFoundItem"/>
+    <testcase name="found item created" time="0.014" classname="ItemsCreateFoundItem"/>
+  </testsuite>
+  <testsuite name="Items / Create matching lost item" id="fb928414-0438-412e-b095-b6b0dae92c29" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.010">
+    <testcase name="HTTP 201" time="0.010" classname="ItemsCreateMatchingLostItem"/>
+    <testcase name="lost item created" time="0.010" classname="ItemsCreateMatchingLostItem"/>
+  </testsuite>
+  <testsuite name="Items / Get found item details" id="bf8ddbb0-1b11-48ef-b0eb-49b48219f4f6" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.008">
+    <testcase name="HTTP 200" time="0.008" classname="ItemsGetFoundItemDetails"/>
+    <testcase name="found title returned" time="0.008" classname="ItemsGetFoundItemDetails"/>
+  </testsuite>
+  <testsuite name="Items / Possible matches for lost item" id="c87b4d61-2ac4-4b64-a6c0-66ac8ab84f94" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.008">
+    <testcase name="HTTP 200" time="0.008" classname="ItemsPossibleMatchesForLostItem"/>
+    <testcase name="found item matched" time="0.008" classname="ItemsPossibleMatchesForLostItem"/>
+  </testsuite>
+  <testsuite name="Items / Edit my found item" id="86ffa285-7504-49c1-b4ca-53cf02deb63b" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.010">
+    <testcase name="HTTP 200" time="0.010" classname="ItemsEditMyFoundItem"/>
+    <testcase name="listing update applied" time="0.010" classname="ItemsEditMyFoundItem"/>
+  </testsuite>
+  <testsuite name="Claims / Register claimant" id="157fae8a-2d27-45c0-8e78-6d8fd539c736" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.262">
+    <testcase name="HTTP 201" time="0.262" classname="ClaimsRegisterClaimant"/>
+    <testcase name="successful authentication" time="0.262" classname="ClaimsRegisterClaimant"/>
+  </testsuite>
+  <testsuite name="Claims / Submit claim" id="fe60a489-a8f0-4951-9ecc-3a6aaa82e8a8" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.018">
+    <testcase name="HTTP 201" time="0.018" classname="ClaimsSubmitClaim"/>
+    <testcase name="claim pending" time="0.018" classname="ClaimsSubmitClaim"/>
+  </testsuite>
+  <testsuite name="Claims / Claims I submitted" id="ca87a72b-fb3a-4f5e-9886-5633001228c3" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.022">
+    <testcase name="HTTP 200" time="0.022" classname="ClaimsClaimsISubmitted"/>
+    <testcase name="claim appears for claimant" time="0.022" classname="ClaimsClaimsISubmitted"/>
+  </testsuite>
+  <testsuite name="Claims / Claims on my items" id="c17d586c-1b57-4741-8365-be299eeed5cd" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.022">
+    <testcase name="HTTP 200" time="0.022" classname="ClaimsClaimsOnMyItems"/>
+    <testcase name="claim appears in owner inbox" time="0.022" classname="ClaimsClaimsOnMyItems"/>
+  </testsuite>
+  <testsuite name="Claims / Approve claim" id="52f0ab04-a52b-4725-9374-d76daf2b3599" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.025">
+    <testcase name="HTTP 200" time="0.025" classname="ClaimsApproveClaim"/>
+    <testcase name="claim approved" time="0.025" classname="ClaimsApproveClaim"/>
+  </testsuite>
+  <testsuite name="Claims / Approved claim handover data" id="c369c689-f02f-4a2b-93f8-2841f9e9b5c4" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.009">
+    <testcase name="HTTP 200" time="0.009" classname="ClaimsApprovedClaimHandoverData"/>
+    <testcase name="handover details revealed" time="0.009" classname="ClaimsApprovedClaimHandoverData"/>
+  </testsuite>
+  <testsuite name="Access Control and Cleanup / Admin list denied to regular user" id="d6a441db-829f-41e2-b9da-0feff17f7e99" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.006">
+    <testcase name="HTTP 403" time="0.006" classname="AccessControlAndCleanupAdminListDeniedToRegularUser"/>
+    <testcase name="regular user denied" time="0.006" classname="AccessControlAndCleanupAdminListDeniedToRegularUser"/>
+  </testsuite>
+  <testsuite name="Access Control and Cleanup / Admin remove denied to regular user" id="07179132-a931-4376-a45a-24162543153d" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.004">
+    <testcase name="HTTP 403" time="0.004" classname="AccessControlAndCleanupAdminRemoveDeniedToRegularUser"/>
+    <testcase name="regular user denied" time="0.004" classname="AccessControlAndCleanupAdminRemoveDeniedToRegularUser"/>
+  </testsuite>
+  <testsuite name="Access Control and Cleanup / Delete synthetic found item" id="65e7fa82-c71e-4ead-a70c-4a5765592d27" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.011">
+    <testcase name="HTTP 200" time="0.011" classname="AccessControlAndCleanupDeleteSyntheticFoundItem"/>
+    <testcase name="synthetic found item deleted" time="0.011" classname="AccessControlAndCleanupDeleteSyntheticFoundItem"/>
+  </testsuite>
+  <testsuite name="Access Control and Cleanup / Delete synthetic lost item" id="743de08b-f52d-462c-af7f-bdc4955a3bc2" timestamp="2026-11-29T07:53:59.160Z" tests="2" failures="0" errors="0" time="0.007">
+    <testcase name="HTTP 200" time="0.007" classname="AccessControlAndCleanupDeleteSyntheticLostItem"/>
+    <testcase name="synthetic lost item deleted" time="0.007" classname="AccessControlAndCleanupDeleteSyntheticLostItem"/>
+  </testsuite>
+</testsuites>
